@@ -1,0 +1,15 @@
+# React
+node_modules
+build
+dist
+.env
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# General
+.vscode/
+.DS_Store
